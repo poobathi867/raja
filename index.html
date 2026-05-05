@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Poobathi Rajan M — Full-Stack Developer portfolio showcasing React, Firebase, Three.js, AI/ML projects. Building stunning web & mobile applications.">
+  <meta name="keywords" content="Full-Stack Developer, React, Firebase, Three.js, AI, Portfolio, Web Developer">
+  <meta name="author" content="Poobathi Rajan M">
+  <meta name="theme-color" content="#6c5ce7">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Poobathi Rajan M | Full-Stack Developer">
+  <meta property="og:description"
+    content="Building beautiful, intelligent web experiences with React, Firebase, and AI.">
+  <meta property="og:type" content="website">
+
+  <title>Poobathi Rajan M | Full-Stack Developer & AI Enthusiast</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <div class="loader-text">Loading Portfolio...</div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Background Technology Animation -->
+  <canvas id="particles-canvas"></canvas>
+
+
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <span class="logo-dot"></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Education</a>
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+      </div>
+      <div class="nav-toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- HERO SECTION -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="status-dot"></span>
+            Available for opportunities
+          </div>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">POOBATHI<span class="gradient-text"> RAJAN M</span></h1>
+          <h2 class="hero-title">
+            <span class="typed-text"></span><span class="typed-cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Passionate full-stack developer crafting intelligent, beautiful, and high-performance
+            web & mobile applications. Specializing in React, Firebase, Three.js, and AI integration.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M15 3h6v6" />
+                <path d="M10 14L21 3" />
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              </svg>
+              View Projects
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              Contact Me
+            </a>
+          </div>
+
+        </div>
+        <div class="hero-visual">
+          <div class="hero-avatar-wrapper">
+            <div class="hero-avatar">
+              <span class="avatar-placeholder">PTR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- ABOUT SECTION -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Get to know me</p>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">A passionate developer who turns complex problems into
+          elegant solutions</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-image-container reveal-left">
+          <div class="about-image-card">
+            <div class="about-code-block">
+              <div class="code-line">
+                <span class="code-line-number">1</span>
+                <span><span class="code-keyword">const</span> <span class="code-variable">developer</span> <span
+                    class="code-operator">=</span> <span class="code-bracket">{</span></span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">2</span>
+                <span>&nbsp;&nbsp;<span class="code-property">name</span><span class="code-operator">:</span> <span
+                    class="code-string">"Poobathi Rajan M"</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">3</span>
+                <span>&nbsp;&nbsp;<span class="code-property">role</span><span class="code-operator">:</span> <span
+                    class="code-string">"Full-Stack Developer"</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">4</span>
+                <span>&nbsp;&nbsp;<span class="code-property">location</span><span class="code-operator">:</span> <span
+                    class="code-string">"Tamil Nadu, India"</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">5</span>
+                <span>&nbsp;&nbsp;<span class="code-property">passion</span><span class="code-operator">:</span> <span
+                    class="code-string">"Building impactful apps"</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">6</span>
+                <span>&nbsp;&nbsp;<span class="code-property">stack</span><span class="code-operator">:</span> <span
+                    class="code-bracket">[</span></span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">7</span>
+                <span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"React"</span>, <span
+                    class="code-string">"Firebase"</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">8</span>
+                <span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Three.js"</span>, <span
+                    class="code-string">"AI/ML"</span></span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">9</span>
+                <span>&nbsp;&nbsp;<span class="code-bracket">]</span>,</span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">10</span>
+                <span>&nbsp;&nbsp;<span class="code-property">available</span><span class="code-operator">:</span> <span
+                    class="code-keyword">true</span></span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">11</span>
+                <span><span class="code-bracket">}</span><span class="code-operator">;</span></span>
+              </div>
+              <div class="code-line">
+                <span class="code-line-number">12</span>
+                <span class="code-comment">// Let's build something amazing! 🚀</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-details reveal-right">
+          <h3>Crafting Digital <span class="gradient-text">Experiences</span></h3>
+          <p>
+            I am a Software Engineering Student and a Full-Stack Developer focused on building smart solutions using AI
+            and ML. My background includes experience in integrating Generative AI models into applications, offering
+            practical solutions by creating fully functional Minimum Viable Products, and proving solutions by
+            showcasing my product development for the B2B and B2C market.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <div class="highlight-icon">🎯</div>
+              <div class="highlight-title">Problem Solver</div>
+              <div class="highlight-value">Complex systems, elegant solutions</div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🚀</div>
+              <div class="highlight-title">Fast Learner</div>
+              <div class="highlight-value">Always adopting new tech</div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🎨</div>
+              <div class="highlight-title">ML Enthusiast</div>
+              <div class="highlight-value">Adapt Machine learning</div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🤖</div>
+              <div class="highlight-title">AI Integration</div>
+              <div class="highlight-value">LLM-powered smart features</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- SKILLS SECTION -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">My toolkit</p>
+        <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Technologies I use to bring ideas to life</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming -->
+        <div class="skill-category reveal" data-delay="0">
+          <div class="skill-category-header">
+            <h3 class="skill-category-title">Programming</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="tag-dot"></span>Python</li>
+            <li><span class="tag-dot"></span>Java</li>
+          </ul>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category reveal" data-delay="100">
+          <div class="skill-category-header">
+            <h3 class="skill-category-title">Frontend</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="tag-dot"></span>HTML</li>
+            <li><span class="tag-dot"></span>CSS</li>
+            <li><span class="tag-dot"></span>JavaScript</li>
+            <li><span class="tag-dot"></span>React</li>
+          </ul>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category reveal" data-delay="200">
+          <div class="skill-category-header">
+            <h3 class="skill-category-title">Backend</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="tag-dot"></span>Python-Flask,FastAPI</li>
+            <li><span class="tag-dot"></span>Java</li>
+            <li><span class="tag-dot"></span>Vite</li>
+          </ul>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category reveal" data-delay="300">
+          <div class="skill-category-header">
+            <h3 class="skill-category-title">Database</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="tag-dot"></span>PostgreSQL</li>
+            <li><span class="tag-dot"></span>MongoDB</li>
+            <li><span class="tag-dot"></span>Firebase</li>
+          </ul>
+        </div>
+
+        <!-- AI & Machine Learning -->
+        <div class="skill-category reveal" data-delay="400">
+          <div class="skill-category-header">
+            <h3 class="skill-category-title">AI/ML</h3>
+          </div>
+          <ul class="skill-list">
+            <li><span class="tag-dot"></span>Scikit-learn</li>
+            <li><span class="tag-dot"></span>TensorFlow</li>
+            <li><span class="tag-dot"></span>OpenCV</li>
+            <li><span class="tag-dot"></span>Numpy</li>
+            <li><span class="tag-dot"></span>Pandas</li>
+          </ul>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- PROJECTS SECTION -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">My work</p>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Real-world applications I've built from scratch</p>
+      </div>
+
+      <!-- Featured Project: TN StudyMate -->
+      <div class="project-featured reveal-scale" data-delay="100">
+        <div class="project-featured-inner">
+          <div class="project-preview">
+            <div class="project-mockup">
+              <div class="mockup-browser">
+                <div class="mockup-toolbar">
+                  <div class="mockup-dot"></div>
+                  <div class="mockup-dot"></div>
+                  <div class="mockup-dot"></div>
+                  <div class="mockup-url">tn-studymate.netlify.app</div>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-line"></div>
+                  <div class="mockup-line"></div>
+                  <div class="mockup-line"></div>
+                  <div class="mockup-line"></div>
+                  <div class="mockup-line"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-details">
+            <p class="project-label"><span class="star">⭐</span> Full-Stack AI Driven Educational Platform</p>
+            <h3 class="project-name">TN StudyMate</h3>
+            <p class="project-desc">
+              Developed an educational ecosystem using React, Firebase, Node.js and an immersive 3D Dashboard. The
+              platform integrated LLaMA 3.1 via Groq API for real-time AI tutoring and feature a custom Python-based
+              weighted branch algorithm for career guidance/recommendations. The entire system is powered by a secure
+              Firebase backend, ensuring a seamless and reliable end-to-end learning experience.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link project-link-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6" />
+                  <path d="M10 14L21 3" />
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="project-link project-link-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Project: EduSync -->
+      <div class="project-featured reveal-scale" data-delay="200" style="margin-top: 40px;">
+        <div class="project-featured-inner" style="flex-direction: row-reverse;">
+          <div class="project-preview">
+            <div class="project-mockup">
+              <div class="mockup-browser">
+                <div class="mockup-toolbar">
+                  <div class="mockup-dot"></div>
+                  <div class="mockup-dot"></div>
+                  <div class="mockup-dot"></div>
+                  <div class="mockup-url">edusync.netlify.app</div>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-line"></div>
+                  <div class="mockup-line"></div>
+                  <div class="mockup-line"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-details">
+            <p class="project-label"><span class="star">⭐</span> AI Powered Learning Management System</p>
+            <h3 class="project-name">EduSync</h3>
+            <p class="project-desc">
+              Developed an AI integrated LMS using React and Node.js featuring a progressive multi-stage learning path
+              backed by a robust backend architecture. The platform incorporates a web-based assistance for automated
+              grading, real-time voice recognition test, and a WebSocket implementation for seamless in-app management.
+              Powered by MongoDB and Firebase backend, the system delivers comprehensive analytical dashboard,
+              automated progress insights and automated reporting.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link project-link-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6" />
+                  <path d="M10 14L21 3" />
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                </svg>
+                Live Demo
+              </a>
+              <a href="#" class="project-link project-link-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- EXPERIENCE / EDUCATION SECTION -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">My journey</p>
+        <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Key milestones in my academic journey</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal" data-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">B.Tech. - Artificial Intelligence & Data Science</h3>
+            <p class="timeline-org">Nadar Saraswathi College of Engineering & Technology, Theni</p>
+            <p class="timeline-desc">
+              2026 - PRESENT
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">Awards & Certifications</h3>
+            <p class="timeline-org">Continuous Learning</p>
+            <div class="timeline-desc" style="margin-top: 10px;">
+              <ul style="list-style-type: disc; margin-left: 20px; color: var(--text-secondary);">
+                <li>IIT Madras E-Summit '26 Exhibitor</li>
+                <li>IoT & Hardware Systems Integration</li>
+                <li>Full Stack Development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- CONTACT SECTION -->
+  <!-- ═══════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Get in touch</p>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Have a project idea or want to collaborate? Let's talk!</p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info reveal-left">
+          <h3>Let's build something <span class="gradient-text">amazing</span> together</h3>
+          <p>
+            I'm always open to new opportunities, collaborations, and exciting projects.
+            Whether you need a full-stack web application, AI integration, or a stunning
+            UI/UX design — I'm your developer.
+          </p>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="contact-method-icon">📧</div>
+              <div>
+                <div class="contact-method-label">Email</div>
+                <div class="contact-method-value">poobathirajan135@gmail.com</div>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">📍</div>
+              <div>
+                <div class="contact-method-label">Location</div>
+                <div class="contact-method-value">Theni, TN</div>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-method-icon">📱</div>
+              <div>
+                <div class="contact-method-label">Phone</div>
+                <div class="contact-method-value">+91-9500623957</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="social-link" title="GitHub" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" title="LinkedIn" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" title="Whatsapp" aria-label="Whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12.031 0C5.405 0 0 5.406 0 12.031c0 2.115.548 4.184 1.589 6.002L.038 24l6.103-1.6c1.761.983 3.754 1.5 5.89 1.5 6.626 0 12.031-5.406 12.031-12.031C24.062 5.406 18.657 0 12.031 0zm0 21.906c-1.854 0-3.664-.498-5.253-1.44l-.377-.224-3.905 1.023 1.045-3.805-.246-.391C2.33 15.502 1.777 13.793 1.777 12.03c0-5.65 4.598-10.248 10.254-10.248 5.655 0 10.254 4.598 10.254 10.248 0 5.651-4.599 10.254-10.254 10.254zm5.632-7.697c-.309-.154-1.826-.902-2.109-1.005-.283-.103-.49-.154-.697.154-.207.309-.798 1.005-.979 1.211-.18.206-.361.232-.67.078-1.558-.775-2.73-1.442-3.802-3.26-.18-.307.18-.283.488-.895.077-.154.038-.283-.001-.437-.038-.154-.697-1.681-.955-2.302-.251-.606-.505-.523-.697-.533-.18-.009-.387-.012-.594-.012-.207 0-.542.078-.826.386-.283.309-1.084 1.056-1.084 2.574 0 1.518 1.11 2.984 1.265 3.19.155.206 2.176 3.32 5.267 4.653 2.052.886 2.836.953 3.351.802.585-.17 1.826-.746 2.083-1.468.258-.722.258-1.341.18-1.468-.077-.128-.283-.206-.593-.36z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" title="Instagram" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper reveal-right">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="sample@gmail.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Project Collaboration">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">
+              Send Message →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+   <center> <div class="thank-you-wrapper reveal">
+      <h3 class="thank-you-sub">I am looking forward to connect with you</h3>
+      <h2 class="thank-you-text">Thank <span style="color: #0baadf;">You!</span></h2>
+    </div></center>
+  </section>
+
+  <!-- ═══════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <center>
+          <p class="footer-text">
+            © 2026 Poobathi Rajan M. Built with <span class="heart">♥</span> and lots of ☕
+          </p>
+        </center>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
